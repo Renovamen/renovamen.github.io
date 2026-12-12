@@ -30,9 +30,9 @@ socials:
 
 ## Bio
 
-I am a Ph.D. student in the [Computer Science and Engineering](https://www.eecs.psu.edu/) department at [Pennsylvania State University](https://www.psu.edu/) advised by Prof. [George Kesidis](https://www.cse.psu.edu/~gik2/) and Prof. [Lu Lin](https://louise-lulin.github.io/). My current research focuses on improving the reliability of multimodal large language models.
+I am a Ph.D. student in the [Computer Science and Engineering](https://www.eecs.psu.edu/) department at [Pennsylvania State University](https://www.psu.edu/) advised by Prof. [George Kesidis](https://www.cse.psu.edu/~gik2/) and Prof. [Lu Lin](https://louise-lulin.github.io/). My research focuses on enhancing the capabilities and reliability of LLMs and VLMs, as well as developing robust evaluations to guide these improvements. I interned at LinkedIn, Oracle, and Kuaishou.
 
-Previously, I received my master's degree in [Computer Science](https://www.bu.edu/cs/) from [Boston University](https://www.bu.edu/) and my bachelor's degree in [Software Engineering](http://sse.tongji.edu.cn/) from [Tongji University](https://www.tongji.edu.cn/). I also interned at Oracle (OCI) and Kuaishou.
+Previously, I received my master's degree in [Computer Science](https://www.bu.edu/cs/) from [Boston University](https://www.bu.edu/) and my bachelor's degree in [Software Engineering](http://sse.tongji.edu.cn/) from [Tongji University](https://www.tongji.edu.cn/).
 
 By the way, take a look at [some things](/projects) I've built as a web developer, featuring [ohmycv.app](https://ohmycv.app) - a sleek, in-browser, privacy-first Markdown resume builder.
 
@@ -54,7 +54,9 @@ By the way, take a look at [some things](/projects) I've built as a web develope
 
 Yongkang Du, <u>Xiaohan Zou</u>, Minhao Cheng, Lu Lin
 
-[arXiv\:2603.27958](https://arxiv.org/abs/2603.27958)
+*COLM 2026*
+
+[paper](https://arxiv.org/abs/2603.27958) / [data](https://huggingface.co/datasets/duyongka/CARV)
 :::
 
 :::paper[/img/publications/shiftdc.png]

@@ -13,6 +13,16 @@ Please also check my [Google Scholar](https://scholar.google.com/citations?user=
 [paper](https://arxiv.org/abs/2604.17768)
 :::
 
+:::paper[/img/publications/carv.png]
+**CARV: A Diagnostic Benchmark for Compositional Analogical Reasoning in Multimodal LLMs**
+
+Yongkang Du, <u>Xiaohan Zou</u>, Minhao Cheng, Lu Lin
+
+*COLM 2026*
+
+[paper](https://arxiv.org/abs/2603.27958) / [data](https://huggingface.co/datasets/duyongka/CARV)
+:::
+
 :::paper[/img/publications/shiftdc.png]
 **Understanding and Rectifying Safety Perception Distortion in VLMs**
 
@@ -76,14 +86,6 @@ Zhaohui Li, Feiwen Xiao, Jiaju Lin, <u>Xiaohan Zou</u>, Qingxiao Zheng, Jinjun X
 
 ## Preprints
 
-:::paper[/img/publications/carv.png]
-**CARV: A Diagnostic Benchmark for Compositional Analogical Reasoning in Multimodal LLMs**
-
-Yongkang Du, <u>Xiaohan Zou</u>, Minhao Cheng, Lu Lin
-
-[arXiv\:2603.27958](https://arxiv.org/abs/2603.27958)
-:::
-
 :::paper[/img/publications/rebq.png]
 **Reconstruct before Query: Continual Missing Modality Learning with Decomposed Prompt Collaboration**
 
@@ -100,6 +102,17 @@ Shu Zhao, <u>Xiaohan Zou</u>, Tan Yu, Huijuan Xu
 [arXiv\:2209.13822](http://arxiv.org/abs/2209.13822)
 :::
 
+## Workshop Papers
+
+:::paper[/img/publications/mllm-safety-survey.png]
+**Evolving Safety Landscape of Multi-modal Large Language Models: A Survey of Emerging Threats and Safeguards**
+
+Xi Li, Shu Zhao, <u>Xiaohan Zou</u>, Fei Zhao, Fuxiao Liu, Yusen Zhang, Cheng Han, Yushun Dong, Jiaqi Wang
+
+*ICLR 2026 Workshop: Principled Design for Trustworthy AI*
+
+[paper](https://arxiv.org/pdf/2608.07535)
+:::
 
 ## Journal Papers
 
